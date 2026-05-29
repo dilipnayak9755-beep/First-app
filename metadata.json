@@ -1,0 +1,6 @@
+{
+  "name": "CodeGram",
+  "description": "A beautiful, responsive social media application for developers, built with Jetpack Compose. Fulfill actions like signup, login, updating profile with avatar, and sharing code/posts in real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
